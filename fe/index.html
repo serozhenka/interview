@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Video analysis</title>
+  </head>
+  <body>
+    <main>
+      <h1>Video analysis</h1>
+      <form action="/analyze" method="post" enctype="multipart/form-data">
+        <label for="video">Video file</label>
+        <input id="video" name="file" type="file" accept="video/*" required>
+        <button type="submit">Analyze</button>
+      </form>
+      <pre id="result" aria-live="polite"></pre>
+    </main>
+  </body>
+</html>
